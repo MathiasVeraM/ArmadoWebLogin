@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Mathias del futuro, no olvidarse de poner esto, fundamental para media querys -->
+    <meta name="description" content="Esta es una pagina web de practica de Armado HMTL y CSS, por Mathias Vera">
+    <link href="css/style.css" rel="stylesheet">
+    <title>Armado HTML y CSS</title>
+</head>
+<body>
+    <section class="contenedor">
+        <section class="seccion1">
+            <h2>AdminExpress</h2>
+        </section>
+        <section class="seccion2">
+            <div class="welcome">
+                <p id="title">Let's <strong>Sign In! 👇</strong></p>
+                <p>Hey!, Enter your details to get sign in<br/>to your account</p>
+            </div>
+            <br/>
+            <form>
+                <div class="email">
+                    <p>Email</p>
+                    <label for="email-input"><img src="images/Mail.png"></label>
+                    <input type="email" name="email-input" placeholder="Enter Email">
+                </div>
+                <div class="password">
+                    <p>Password</p>
+                    <label for="password-input"><img src="images/Lock.png"></label>
+                    <input type="password" name="password-input" placeholder="Enter Password"><button class="see-password"><img src="images/Eye.png"></button>
+                </div>
+                <p class="forgot-password"><a href="index.html">Forgot Password?</a></p>
+                <br/>
+                <button class="sign-in">Sign In</button>
+            </form>
+        </section>
+    </>
+</body>
+</html>
